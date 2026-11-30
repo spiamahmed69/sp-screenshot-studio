@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://spiamahmed69.github.io/sp-screenshot-studio/sitemap.xml
