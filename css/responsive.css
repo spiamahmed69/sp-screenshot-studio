@@ -1,0 +1,24 @@
+/* SP Screenshot Studio — responsive breakpoints */
+@media (max-width: 900px) {
+  .hero-grid { grid-template-columns: 1fr; gap: 20px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  h1 { font-size: 1.75rem; }
+}
+@media (max-width: 600px) {
+  body { font-size: 15px; }
+  .wrap { padding-left: 14px; padding-right: 14px; }
+  .header-inner { padding: 12px 14px; }
+  .main-nav a { padding: 7px 9px; font-size: 0.88rem; }
+  .hero { padding: 28px 0 22px; }
+  h1 { font-size: 1.5rem; }
+  h2 { font-size: 1.25rem; }
+  .panel { padding: 16px 14px 14px; }
+  .stage { padding: 8px; }
+  .footer-grid { grid-template-columns: 1fr; gap: 18px; }
+  .btn { padding: 10px 14px; }
+  .toolbar { gap: 6px; }
+  .tool-btn { padding: 7px 9px; font-size: 0.86rem; }
+  .field input[type="range"] { width: 120px; }
+  .history-item { width: 110px; }
+  .steps li { padding-left: 46px; }
+}
